@@ -187,7 +187,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             {t.research.h2}
           </h2>
           <div className="bento">
-            <article className="tile w6 reveal research-card">
+            <article className="tile w3 reveal research-card">
               <Tag tag={t.research.tag} em={t.research.em} />
               <h3>{t.research.title}</h3>
               <p>{t.research.body}</p>
@@ -201,6 +201,24 @@ export default function HomePage({ lang }: { lang: Lang }) {
                 href="https://www.agenthon.net/#call-for-papers"
               >
                 {t.research.link}
+              </a>
+            </article>
+            <article className="tile w3 reveal research-card result-card">
+              <Tag tag={t.research.result.tag} em={t.research.result.em} />
+              <h3>{t.research.result.title}</h3>
+              <div className="big">
+                {t.research.result.rank}
+                <small>{t.research.result.rankNote}</small>
+              </div>
+              <p>{t.research.result.body}</p>
+              <p className="citation">
+                <span>{t.research.result.cert}</span>
+              </p>
+              <a
+                className="all"
+                href="https://www.agenthon.net/2026/results/#lb-panel-t3"
+              >
+                {t.research.result.link}
               </a>
             </article>
           </div>

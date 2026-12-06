@@ -25,7 +25,10 @@ export type HomeCopy = {
     openSource: { title: string; chips: [string, string, string][] }
     earlier: { title: string; chips: [string, string, string][] }
   }
-  research: { kick: string; h2: string; tag: string; em: string; title: string; body: string; paper: string; authors: string; venue: string; link: string }
+  research: {
+    kick: string; h2: string; tag: string; em: string; title: string; body: string; paper: string; authors: string; venue: string; link: string
+    result: { tag: string; em: string; title: string; body: string; rank: string; rankNote: string; cert: string; link: string }
+  }
   products: { kick: string; h2: string; lead: string; apps: App[] }
   experience: { kick: string; h2: string; jobs: Job[] }
   writing: { kick: string; h2: string; soon: string; month: string; all: string }
@@ -142,6 +145,16 @@ export const home: Record<Lang, HomeCopy> = {
       authors: 'Fery Yundara Putera and Bramantya Farid Prakoso.',
       venue: 'Accepted for poster presentation at Agenthon 2026: Verifiable AI for Quantitative Finance, a workshop at NeurIPS 2026.',
       link: 'Workshop details ↗',
+      result: {
+        tag: 'Competition result',
+        em: 'Final · Nov 2026',
+        title: 'Agenthon 2026, Track 3: Simulation',
+        body: 'Agenthon 2026 is a NeurIPS 2026 Competition Track on verifiable AI for quantitative finance. Track 3 asks for an ABIDES-compatible market simulator that runs faster while its matching-engine semantics and market stylized facts still pass the checks. Team Warkop PuteraPrakoso, with Bramantya Farid Prakoso.',
+        rank: '11th',
+        rankNote: 'of 55 teams in the Final',
+        cert: 'Certificate of Achievement, reference AG26-239-H1X-SXW, verifiable at agenthon.net/verify.',
+        link: 'Final results ↗',
+      },
     },
     products: {
       kick: '// side products',
@@ -302,6 +315,16 @@ export const home: Record<Lang, HomeCopy> = {
       authors: 'Fery Yundara Putera dan Bramantya Farid Prakoso.',
       venue: 'Diterima untuk presentasi poster di Agenthon 2026: Verifiable AI for Quantitative Finance, sebuah workshop di NeurIPS 2026.',
       link: 'Detail workshop ↗',
+      result: {
+        tag: 'Hasil kompetisi',
+        em: 'Final · Nov 2026',
+        title: 'Agenthon 2026, Track 3: Simulation',
+        body: 'Agenthon 2026 adalah NeurIPS 2026 Competition Track tentang AI yang bisa diverifikasi untuk keuangan kuantitatif. Track 3 meminta simulator pasar yang kompatibel dengan ABIDES dan berjalan lebih cepat, sementara semantik matching engine dan stylized facts pasarnya tetap lolos pemeriksaan. Tim Warkop PuteraPrakoso, bersama Bramantya Farid Prakoso.',
+        rank: '#11',
+        rankNote: 'dari 55 tim di babak Final',
+        cert: 'Certificate of Achievement, referensi AG26-239-H1X-SXW, bisa dicek di agenthon.net/verify.',
+        link: 'Hasil final ↗',
+      },
     },
     products: {
       kick: '// produk sampingan',

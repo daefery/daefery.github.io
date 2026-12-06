@@ -235,11 +235,17 @@ test('all homepage internal links resolve and research does not publish the pape
     else if (href.startsWith('/'))
       expect((await request.get(href)).status()).toBe(200)
   }
-  await expect(page.locator('#research a')).toHaveCount(1)
-  await expect(page.locator('#research a')).toHaveAttribute(
+  const researchLinks = page.locator('#research a')
+  await expect(researchLinks).toHaveCount(2)
+  await expect(researchLinks.nth(0)).toHaveAttribute(
     'href',
     'https://www.agenthon.net/#call-for-papers',
   )
+  await expect(researchLinks.nth(1)).toHaveAttribute(
+    'href',
+    'https://www.agenthon.net/2026/results/#lb-panel-t3',
+  )
+  await expect(page.locator('#research')).not.toContainText('.pdf')
   await page
     .getByRole('link', { name: /A marketing agent that can't publish/ })
     .click()
